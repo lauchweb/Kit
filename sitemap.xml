@@ -3,22 +3,32 @@
 
     <url>
         <loc>https://kitsoz.com/</loc>
+        <changefreq>monthly</changefreq>
+        <priority>1.0</priority>
     </url>
 
     <url>
         <loc>https://kitsoz.com/about.html</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <url>
-        <loc>https://kitsoz.com/here.html</loc>
+        <loc>https://kitsoz.com/locate.html</loc>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
     </url>
 
     <url>
         <loc>https://kitsoz.com/terms.html</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
     </url>
 
     <url>
         <loc>https://kitsoz.com/privacy.html</loc>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
     </url>
 
 </urlset>
