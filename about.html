@@ -4,11 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>About Kitsoz | Retail & Great Finds</title>
+    <title>About - KIKSOZ</title>
 
     <meta name="description" content="Our story, what drives Kitsoz, and the ideas behind the products and discoveries we choose to bring to retail.">
 
     <meta name="robots" content="index, follow">
+    <meta name="author" content="Kitsoz">
+    <meta name="theme-color" content="#fafafa">
+
+    <link rel="canonical" href="https://kitsoz.com/about.html">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="favicon.png">
 
     <style>
         * {
@@ -26,63 +32,94 @@
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            background-color: #fffdf7;
-            color: #183b66;
+            background-color: #fafafa;
+            color: #103e70;
             font-family: Arial, Helvetica, sans-serif;
         }
 
-        /* Main */
-        main {
-            flex: 1;
+        /* Header - Original Homepage Design */
+        header {
             width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 55px 40px 80px;
+            padding: 28px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
         }
 
-        .page-title {
-            color: #164f8a;
+        .header-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .home-title {
+            color: #103f75;
             font-size: 3rem;
             font-weight: 700;
             letter-spacing: -1px;
-            margin-bottom: 30px;
+            text-transform: uppercase;
         }
 
-        .about-content {
-            max-width: 720px;
-        }
-
-        .about-content p {
-            font-size: 1.08rem;
-            line-height: 1.8;
-            margin-bottom: 25px;
-            color: #183b66;
-        }
-
-        .about-content .statement {
-            color: #164f8a;
-            font-size: 1.35rem;
-            line-height: 1.6;
+        .home-philosophy {
+            margin-top: 4px;
+            color: #103f75;
+            font-size: 1.05rem;
             font-weight: 600;
-            margin-bottom: 35px;
+            line-height: 1.6;
         }
 
-        /* Back to Home */
-        .back-home {
-            display: inline-block;
-            margin-top: 35px;
-            color: #164f8a;
+        .header-links {
+            display: flex;
+            align-items: center;
+            gap: 24px;
+            padding-top: 12px;
+        }
+
+        .header-link {
+            color: #103f75;
             text-decoration: none;
             font-size: 0.95rem;
             font-weight: 600;
             transition: opacity 0.2s ease;
         }
 
-        .back-home:hover {
+        .header-link:hover {
             opacity: 0.7;
         }
 
-        /* Footer */
+        /* Main */
+        main {
+            flex: 1;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 45px 40px 60px;
+        }
+
+        .about-content {
+            width: 100%;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            font-size: 1rem;
+            line-height: 1.85;
+            margin-bottom: 25px;
+            color: #103e70;
+            font-weight: 400;
+        }
+
+        .about-content .statement {
+            color: #103f75;
+            font-size: 1.35rem;
+            line-height: 1.6;
+            font-weight: 600;
+            margin-bottom: 35px;
+        }
+
+        /* Footer - Original Homepage Design */
         footer {
             width: 100%;
             padding: 24px 40px;
@@ -90,11 +127,11 @@
             justify-content: space-between;
             align-items: center;
             font-size: 0.9rem;
-            color: #183b66;
+            color: #103e70;
         }
 
         footer a {
-            color: #183b66;
+            color: #103e70;
             text-decoration: none;
         }
 
@@ -110,18 +147,37 @@
 
         /* Mobile */
         @media (max-width: 600px) {
-            main {
-                padding: 45px 20px 60px;
+            header {
+                padding: 22px 20px;
+                gap: 16px;
             }
 
-            .page-title {
+            .home-title {
                 font-size: 2.2rem;
-                margin-bottom: 30px;
+            }
+
+            .home-philosophy {
+                margin-top: 4px;
+                font-size: 1rem;
+                line-height: 1.55;
+            }
+
+            .header-links {
+                gap: 18px;
+                padding-top: 8px;
+            }
+
+            .header-link {
+                font-size: 0.9rem;
+            }
+
+            main {
+                padding: 35px 24px 45px;
             }
 
             .about-content p {
-                font-size: 1rem;
-                line-height: 1.7;
+                font-size: 0.95rem;
+                line-height: 1.8;
             }
 
             .about-content .statement {
@@ -129,13 +185,26 @@
                 margin-bottom: 35px;
             }
 
-            .back-home {
-                margin-top: 35px;
-            }
-
             footer {
                 padding: 20px;
                 font-size: 0.85rem;
+                gap: 16px;
+            }
+
+            .footer-right {
+                gap: 8px;
+                flex-wrap: wrap;
+                justify-content: flex-end;
+            }
+        }
+
+        @media (max-width: 380px) {
+            header {
+                flex-wrap: wrap;
+            }
+
+            .header-links {
+                padding-top: 0;
             }
         }
     </style>
@@ -143,8 +212,22 @@
 
 <body>
 
+    <header>
+        <div class="header-brand">
+            <h1 class="home-title">About Kitsoz</h1>
+
+            <div class="home-philosophy">
+                Discovering what's worth finding.
+            </div>
+        </div>
+
+        <div class="header-links">
+            <a class="header-link" href="index.html">Home</a>
+            <a class="header-link" href="locate.html">Locate</a>
+        </div>
+    </header>
+
     <main>
-        <h1 class="page-title">About Kitsoz</h1>
 
         <section class="about-content">
 
@@ -205,25 +288,24 @@
                 We are Kitsoz. And we are just getting started.
             </p>
 
-            <a class="back-home" href="index.html">← Back to Home</a>
-
         </section>
+
     </main>
 
     <footer>
         <div>
-            Do not change &copy; Kitsoz 2024-2026
+            &copy; Kitsoz 2024-2026
         </div>
 
         <div class="footer-right">
             <a href="terms.html">Terms</a>
-            <span>|</span>
+            <span>·</span>
             <a href="privacy.html">Privacy</a>
-            <span>|</span>
+            <span>·</span>
             <a href="https://www.instagram.com/kitsoz_"
                target="_blank"
                rel="noopener noreferrer">Follow</a>
-            <span>|</span>
+            <span>·</span>
             <a href="mailto:info@kitsoz.com">Contact</a>
         </div>
     </footer>
